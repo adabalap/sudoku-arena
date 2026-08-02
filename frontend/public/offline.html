@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>You're offline — Sudoku Arena</title>
+    <style>
+      body {
+        font-family: Roboto, system-ui, sans-serif;
+        background: #FFFBFE;
+        color: #1C1B1F;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        margin: 0;
+        text-align: center;
+        padding: 24px;
+        box-sizing: border-box;
+      }
+      .card {
+        max-width: 360px;
+      }
+      h1 { font-size: 1.25rem; margin-bottom: 8px; }
+      p { color: #49454F; line-height: 1.5; }
+      button {
+        margin-top: 16px;
+        padding: 10px 24px;
+        border-radius: 20px;
+        border: none;
+        background: #6750A4;
+        color: white;
+        font-size: 0.95rem;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>You're offline</h1>
+      <p>Sudoku Arena needs a connection for live games, presence, and syncing your
+      progress. Reconnect to the internet and try again — any in-progress solo game
+      will resume where you left off.</p>
+      <button onclick="location.reload()">Retry</button>
+    </div>
+  </body>
+</html>
